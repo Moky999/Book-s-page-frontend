@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dystopia Section</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dystopia.css">
+</head>
+<body>
+    <h1 class="section-title">Dystopia</h1>
+    <h2 class="section-subtitle">In a world where freedom is fiction, survival is rebellion.</h2>
+    <div class="search-container">
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search by title or author...">
+            <button type="submit" id="searchBtn">Search</button>
+            <button type="button" id="backBtn" class="back-btn" style="display: none;">Back</button>
+        </form>
+    </div>
+    <div id="notFound" class="not-found" style="display: none;">No books found matching your search.</div>
+    <div class="book-grid">
+        <div class="book-card">
+            <img src="Dystopia images/Divergent.jpeg" alt="Divergent">
+            <div class="book-title">Divergent</div>
+            <div class="book-author">by Veronica Roth</div>
+            <div class="book-price">£250</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Insurgent.jpg" alt="Insurgent">
+            <div class="book-title">Insurgent</div>
+            <div class="book-author">by Veronica Roth</div>
+            <div class="book-price">£250</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Allegiant.jpg" alt="Allegiant">
+            <div class="book-title">Allegiant</div>
+            <div class="book-author">by Veronica Roth</div>
+            <div class="book-price">£250</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Legend.jpg" alt="Legend">
+            <div class="book-title">Legend</div>
+            <div class="book-author">by Marie Lu</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Prodigy.jpg" alt="Prodigy">
+            <div class="book-title">Prodigy</div>
+            <div class="book-author">by Marie Lu</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Champion.jpg" alt="Champion">
+            <div class="book-title">Champion</div>
+            <div class="book-author">by Marie Lu</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Rebel.jpg" alt="Rebel">
+            <div class="book-title">Rebel</div>
+            <div class="book-author">by Marie Lu</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Red Rising.jpg" alt="Red Rising">
+            <div class="book-title">Red Rising</div>
+            <div class="book-author">by Pierce Brown</div>
+            <div class="book-price">£350</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Golden Sun.jpg" alt="Golden Son">
+            <div class="book-title">Golden Son</div>
+            <div class="book-author">by Pierce Brown</div>
+            <div class="book-price">£350</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/The Hunger Games.jpeg" alt="The Hunger Games">
+            <div class="book-title">The Hunger Games</div>
+            <div class="book-author">by Suzanne Collins</div>
+            <div class="book-price">£350</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Catching Fire.jpeg" alt="Catching Fire">
+            <div class="book-title">Catching Fire</div>
+            <div class="book-author">by Suzanne Collins</div>
+            <div class="book-price">£350</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Mockinjay.jpg" alt="Mockinjay">
+            <div class="book-title">Mockinjay</div>
+            <div class="book-author">by Suzanne Collins</div>
+            <div class="book-price">£350</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/The Maze Runner.jpeg" alt="The Maze Runner">
+            <div class="book-title">The Maze Runner</div>
+            <div class="book-author">by James Dashner</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/The Scorch Trials.jpg" alt="The Scorch Trials">
+            <div class="book-title">The Scorch Trials</div>
+            <div class="book-author">by James Dashner</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/The Death Cure.jpeg" alt="The Death Cure">
+            <div class="book-title">The Death Cure</div>
+            <div class="book-author">by James Dashner</div>
+            <div class="book-price">£300</div>
+        </div>
+        <div class="book-card">
+            <img src="Dystopia images/Ready Player One.jpg" alt="Ready Player One">
+            <div class="book-title">Ready Player One</div>
+            <div class="book-author">by Ernest Cline</div>
+            <div class="book-price">£350</div>
+        </div>
+    </div>
+    <div id="modalOverlay" class="modal-overlay" style="display:none;">
+        <div id="bookModal" class="book-modal-rect">
+            <button id="closeModalBtn" class="modal-close">&times;</button>
+            <img id="modalBookImg" class="modal-book-img" src="" alt="Book Cover">
+            <div class="modal-book-info">
+                <div id="modalBookTitle" class="modal-book-title"></div>
+                <div id="modalBookAuthor" class="modal-book-author"></div>
+                <div id="modalBookDesc" class="modal-book-desc"></div>
+                <div id="modalBookPrice" class="modal-book-price"></div>
+                <div class="modal-actions">
+                    <button id="modalAddCartBtn" class="modal-add-cart">Add to Cart</button>
+                    <button id="modalWishlistBtn" class="modal-favorite">&#9825;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="dystopia.js"></script>
+</body>
+</html>
